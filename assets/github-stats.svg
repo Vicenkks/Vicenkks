@@ -4,52 +4,52 @@
 <rect width="800" height="545" rx="16" fill="#0d1117"/>
 <style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#c9d1d9;font-size:14px}.title{fill:#e63946;font-size:22px;font-weight:bold}.value{fill:#fff;font-size:30px;font-weight:bold}.muted{fill:#8b949e;font-size:12px}</style>
 <text x="30" y="40" class="title">GITHUB // ANALYTICS</text>
-<text x="30" y="95" class="value">18</text>
+<text x="30" y="95" class="value">19</text>
 <text x="30" y="122">Public repos</text>
 <text x="280" y="95" class="value">5</text>
 <text x="280" y="122">Private repos</text>
-<text x="530" y="95" class="value">17,512</text>
+<text x="530" y="95" class="value">17,518</text>
 <text x="530" y="122">Authored commits</text>
 <text x="30" y="166">LANGUAGES // CODE VOLUME</text>
 <text x="30" y="200">Python</text>
 <rect x="200" y="188" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="188" width="232.36" height="12" rx="6" fill="#e63946"/>
+<rect x="200" y="188" width="232.05" height="12" rx="6" fill="#e63946"/>
 <text x="740" y="200" text-anchor="end">51.6%</text>
 <text x="30" y="232">JavaScript</text>
 <rect x="200" y="220" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="220" width="85.44" height="12" rx="6" fill="#e63946"/>
-<text x="740" y="232" text-anchor="end">19.0%</text>
+<rect x="200" y="220" width="88.96" height="12" rx="6" fill="#e63946"/>
+<text x="740" y="232" text-anchor="end">19.8%</text>
 <text x="30" y="264">CSS</text>
 <rect x="200" y="252" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="252" width="51.56" height="12" rx="6" fill="#e63946"/>
-<text x="740" y="264" text-anchor="end">11.5%</text>
+<rect x="200" y="252" width="52.41" height="12" rx="6" fill="#e63946"/>
+<text x="740" y="264" text-anchor="end">11.6%</text>
 <text x="30" y="296">HTML</text>
 <rect x="200" y="284" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="284" width="35.51" height="12" rx="6" fill="#e63946"/>
-<text x="740" y="296" text-anchor="end">7.9%</text>
+<rect x="200" y="284" width="34.71" height="12" rx="6" fill="#e63946"/>
+<text x="740" y="296" text-anchor="end">7.7%</text>
 <text x="30" y="328">TypeScript</text>
 <rect x="200" y="316" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="316" width="34.15" height="12" rx="6" fill="#e63946"/>
-<text x="740" y="328" text-anchor="end">7.6%</text>
+<rect x="200" y="316" width="31.70" height="12" rx="6" fill="#e63946"/>
+<text x="740" y="328" text-anchor="end">7.0%</text>
 <text x="30" y="360">TeX</text>
 <rect x="200" y="348" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="348" width="2.80" height="12" rx="6" fill="#e63946"/>
+<rect x="200" y="348" width="2.60" height="12" rx="6" fill="#e63946"/>
 <text x="740" y="360" text-anchor="end">0.6%</text>
 <text x="30" y="392">Dockerfile</text>
 <rect x="200" y="380" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="380" width="2.41" height="12" rx="6" fill="#e63946"/>
+<rect x="200" y="380" width="2.24" height="12" rx="6" fill="#e63946"/>
 <text x="740" y="392" text-anchor="end">0.5%</text>
 <text x="30" y="424">C</text>
 <rect x="200" y="412" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="412" width="2.10" height="12" rx="6" fill="#e63946"/>
-<text x="740" y="424" text-anchor="end">0.5%</text>
+<rect x="200" y="412" width="1.95" height="12" rx="6" fill="#e63946"/>
+<text x="740" y="424" text-anchor="end">0.4%</text>
 <text x="30" y="456">Makefile</text>
 <rect x="200" y="444" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="444" width="1.91" height="12" rx="6" fill="#e63946"/>
+<rect x="200" y="444" width="1.77" height="12" rx="6" fill="#e63946"/>
 <text x="740" y="456" text-anchor="end">0.4%</text>
 <text x="30" y="488">Mako</text>
 <rect x="200" y="476" width="450" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="476" width="1.13" height="12" rx="6" fill="#e63946"/>
-<text x="740" y="488" text-anchor="end">0.3%</text>
-<text x="30" y="530" class="muted">Updated 2026-11-29 15:39 UTC</text>
+<rect x="200" y="476" width="1.05" height="12" rx="6" fill="#e63946"/>
+<text x="740" y="488" text-anchor="end">0.2%</text>
+<text x="30" y="530" class="muted">Updated 2026-12-02 02:47 UTC</text>
 </svg>
